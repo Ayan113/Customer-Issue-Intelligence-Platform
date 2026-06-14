@@ -1,0 +1,2018 @@
+[
+  {
+    "id": "TKT-0001",
+    "month": "2025-01",
+    "product": "Smart TV",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that battery drains quickly after firmware update on Bravia smart TV.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0002",
+    "month": "2025-06",
+    "product": "Headphones",
+    "category": "Display Problems",
+    "ticket": "Customer reports that display turns black while audio continues on wireless headphones.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0003",
+    "month": "2025-11",
+    "product": "Camera",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that interface freezes during normal use on mirrorless camera.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0004",
+    "month": "2025-04",
+    "product": "Gaming Device",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that connection drops after waking from standby during online gameplay.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0005",
+    "month": "2025-09",
+    "product": "Smart TV",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that device restarts when switching apps when using HDMI input.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0006",
+    "month": "2025-02",
+    "product": "Headphones",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that network setup fails during first-time configuration when paired with my phone.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0007",
+    "month": "2025-07",
+    "product": "Camera",
+    "category": "Login Problems",
+    "ticket": "Customer reports that cannot sign in to account after password reset when using the camera companion app.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0008",
+    "month": "2025-12",
+    "product": "Gaming Device",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that device is stuck on update screen when opening the game store.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0009",
+    "month": "2025-05",
+    "product": "Smart TV",
+    "category": "Login Problems",
+    "ticket": "Customer reports that two-factor code is not accepted inside the TV streaming app.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0010",
+    "month": "2025-11",
+    "product": "Headphones",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that software patch will not install over Wi-Fi while listening over Bluetooth.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0011",
+    "month": "2025-04",
+    "product": "Camera",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that microphone audio sounds muffled during calls after changing lens settings.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0012",
+    "month": "2025-09",
+    "product": "Gaming Device",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that battery drains quickly after firmware update after controller pairing.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0013",
+    "month": "2025-02",
+    "product": "Smart TV",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that volume is very low even at maximum on Bravia smart TV.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0014",
+    "month": "2025-07",
+    "product": "Headphones",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that charging stops before reaching full capacity on wireless headphones.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0015",
+    "month": "2025-12",
+    "product": "Camera",
+    "category": "Display Problems",
+    "ticket": "Customer reports that HDMI input shows no signal on mirrorless camera.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0016",
+    "month": "2025-05",
+    "product": "Gaming Device",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that menus lag after storage becomes almost full during online gameplay.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0017",
+    "month": "2025-10",
+    "product": "Smart TV",
+    "category": "Display Problems",
+    "ticket": "Customer reports that screen flickers during video playback when using HDMI input.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0018",
+    "month": "2025-03",
+    "product": "Headphones",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that apps take too long to open when paired with my phone.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0019",
+    "month": "2025-09",
+    "product": "Camera",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that device cannot find home network when using the camera companion app.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0020",
+    "month": "2025-02",
+    "product": "Gaming Device",
+    "category": "Login Problems",
+    "ticket": "Customer reports that two-factor code is not accepted when opening the game store.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0021",
+    "month": "2025-07",
+    "product": "Smart TV",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that app cannot connect to the device inside the TV streaming app.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0022",
+    "month": "2025-12",
+    "product": "Headphones",
+    "category": "Login Problems",
+    "ticket": "Customer reports that cannot sign in to account after password reset while listening over Bluetooth.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0023",
+    "month": "2025-05",
+    "product": "Camera",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that latest update caused settings to reset after changing lens settings.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0024",
+    "month": "2025-10",
+    "product": "Gaming Device",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that speaker makes crackling noise after controller pairing.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0025",
+    "month": "2025-03",
+    "product": "Smart TV",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that new firmware version introduced unexpected behavior on Bravia smart TV.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0026",
+    "month": "2025-08",
+    "product": "Headphones",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that left channel is quieter than right channel on wireless headphones.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0027",
+    "month": "2025-01",
+    "product": "Camera",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that device becomes warm and battery life is shorter than expected on mirrorless camera.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0028",
+    "month": "2025-07",
+    "product": "Gaming Device",
+    "category": "Display Problems",
+    "ticket": "Customer reports that screen flickers during video playback during online gameplay.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0029",
+    "month": "2025-12",
+    "product": "Smart TV",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that charging stops before reaching full capacity when using HDMI input.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0030",
+    "month": "2025-05",
+    "product": "Headphones",
+    "category": "Display Problems",
+    "ticket": "Customer reports that dead pixels appeared near the corner when paired with my phone.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0031",
+    "month": "2025-10",
+    "product": "Camera",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that device restarts when switching apps when using the camera companion app.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0032",
+    "month": "2025-03",
+    "product": "Gaming Device",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that network setup fails during first-time configuration when opening the game store.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0033",
+    "month": "2025-08",
+    "product": "Smart TV",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that device feels slow after recent update inside the TV streaming app.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0034",
+    "month": "2025-01",
+    "product": "Headphones",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that Bluetooth pairing fails with phone while listening over Bluetooth.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0035",
+    "month": "2025-06",
+    "product": "Camera",
+    "category": "Login Problems",
+    "ticket": "Customer reports that app says account token expired after changing lens settings.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0036",
+    "month": "2025-11",
+    "product": "Gaming Device",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that software patch will not install over Wi-Fi after controller pairing.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0037",
+    "month": "2025-05",
+    "product": "Smart TV",
+    "category": "Login Problems",
+    "ticket": "Customer reports that subscription account is not recognized on Bravia smart TV.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0038",
+    "month": "2025-10",
+    "product": "Headphones",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that firmware update failed midway and device restarted on wireless headphones.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0039",
+    "month": "2025-03",
+    "product": "Camera",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that volume is very low even at maximum on mirrorless camera.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0040",
+    "month": "2025-08",
+    "product": "Gaming Device",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that charging stops before reaching full capacity during online gameplay.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0041",
+    "month": "2025-01",
+    "product": "Smart TV",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that audio is delayed from video when using HDMI input.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0042",
+    "month": "2025-06",
+    "product": "Headphones",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that power indicator shows low battery after short session when paired with my phone.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0043",
+    "month": "2025-11",
+    "product": "Camera",
+    "category": "Display Problems",
+    "ticket": "Customer reports that screen flickers during video playback when using the camera companion app.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0044",
+    "month": "2025-04",
+    "product": "Gaming Device",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that apps take too long to open when opening the game store.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0045",
+    "month": "2025-09",
+    "product": "Smart TV",
+    "category": "Display Problems",
+    "ticket": "Customer reports that colors look washed out after update inside the TV streaming app.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0046",
+    "month": "2025-03",
+    "product": "Headphones",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that game or media playback stutters while listening over Bluetooth.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0047",
+    "month": "2025-08",
+    "product": "Camera",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that app cannot connect to the device after changing lens settings.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0048",
+    "month": "2025-01",
+    "product": "Gaming Device",
+    "category": "Login Problems",
+    "ticket": "Customer reports that subscription account is not recognized after controller pairing.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0049",
+    "month": "2025-06",
+    "product": "Smart TV",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that Wi-Fi disconnects every few minutes on Bravia smart TV.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0050",
+    "month": "2025-11",
+    "product": "Headphones",
+    "category": "Login Problems",
+    "ticket": "Customer reports that app says account token expired on wireless headphones.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0051",
+    "month": "2025-04",
+    "product": "Camera",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that new firmware version introduced unexpected behavior on mirrorless camera.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0052",
+    "month": "2025-09",
+    "product": "Gaming Device",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that left channel is quieter than right channel during online gameplay.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0053",
+    "month": "2025-02",
+    "product": "Smart TV",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that update completed but device reports old version when using HDMI input.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0054",
+    "month": "2025-07",
+    "product": "Headphones",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that sound cuts out during playback when paired with my phone.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0055",
+    "month": "2025-01",
+    "product": "Camera",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that device loses charge overnight even when idle when using the camera companion app.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0056",
+    "month": "2025-06",
+    "product": "Gaming Device",
+    "category": "Display Problems",
+    "ticket": "Customer reports that colors look washed out after update when opening the game store.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0057",
+    "month": "2025-11",
+    "product": "Smart TV",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that power indicator shows low battery after short session inside the TV streaming app.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0058",
+    "month": "2025-04",
+    "product": "Headphones",
+    "category": "Display Problems",
+    "ticket": "Customer reports that screen brightness changes randomly while listening over Bluetooth.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0059",
+    "month": "2025-09",
+    "product": "Camera",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that device feels slow after recent update after changing lens settings.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0060",
+    "month": "2025-02",
+    "product": "Gaming Device",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that Bluetooth pairing fails with phone after controller pairing.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0061",
+    "month": "2025-07",
+    "product": "Smart TV",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that interface freezes during normal use on Bravia smart TV.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0062",
+    "month": "2025-12",
+    "product": "Headphones",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that connection drops after waking from standby on wireless headphones.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0063",
+    "month": "2025-05",
+    "product": "Camera",
+    "category": "Login Problems",
+    "ticket": "Customer reports that user profile fails to sync across devices on mirrorless camera.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0064",
+    "month": "2025-11",
+    "product": "Gaming Device",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that firmware update failed midway and device restarted during online gameplay.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0065",
+    "month": "2025-04",
+    "product": "Smart TV",
+    "category": "Login Problems",
+    "ticket": "Customer reports that login screen keeps loading without error when using HDMI input.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0066",
+    "month": "2025-09",
+    "product": "Headphones",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that device is stuck on update screen when paired with my phone.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0067",
+    "month": "2025-02",
+    "product": "Camera",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that audio is delayed from video when using the camera companion app.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0068",
+    "month": "2025-07",
+    "product": "Gaming Device",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that power indicator shows low battery after short session when opening the game store.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0069",
+    "month": "2025-12",
+    "product": "Smart TV",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that microphone audio sounds muffled during calls inside the TV streaming app.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0070",
+    "month": "2025-05",
+    "product": "Headphones",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that battery drains quickly after firmware update while listening over Bluetooth.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0071",
+    "month": "2025-10",
+    "product": "Camera",
+    "category": "Display Problems",
+    "ticket": "Customer reports that colors look washed out after update after changing lens settings.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0072",
+    "month": "2025-03",
+    "product": "Gaming Device",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that game or media playback stutters after controller pairing.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0073",
+    "month": "2025-09",
+    "product": "Smart TV",
+    "category": "Display Problems",
+    "ticket": "Customer reports that HDMI input shows no signal on Bravia smart TV.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0074",
+    "month": "2025-02",
+    "product": "Headphones",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that menus lag after storage becomes almost full on wireless headphones.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0075",
+    "month": "2025-07",
+    "product": "Camera",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that Wi-Fi disconnects every few minutes on mirrorless camera.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0076",
+    "month": "2025-12",
+    "product": "Gaming Device",
+    "category": "Login Problems",
+    "ticket": "Customer reports that login screen keeps loading without error during online gameplay.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0077",
+    "month": "2025-05",
+    "product": "Smart TV",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that device cannot find home network when using HDMI input.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0078",
+    "month": "2025-10",
+    "product": "Headphones",
+    "category": "Login Problems",
+    "ticket": "Customer reports that user profile fails to sync across devices when paired with my phone.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0079",
+    "month": "2025-03",
+    "product": "Camera",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that update completed but device reports old version when using the camera companion app.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0080",
+    "month": "2025-08",
+    "product": "Gaming Device",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that sound cuts out during playback when opening the game store.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0081",
+    "month": "2025-01",
+    "product": "Smart TV",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that latest update caused settings to reset inside the TV streaming app.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0082",
+    "month": "2025-07",
+    "product": "Headphones",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that speaker makes crackling noise while listening over Bluetooth.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0083",
+    "month": "2025-12",
+    "product": "Camera",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that battery percentage drops suddenly during use after changing lens settings.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0084",
+    "month": "2025-05",
+    "product": "Gaming Device",
+    "category": "Display Problems",
+    "ticket": "Customer reports that HDMI input shows no signal after controller pairing.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0085",
+    "month": "2025-10",
+    "product": "Smart TV",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that battery drains quickly after firmware update on Bravia smart TV.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0086",
+    "month": "2025-03",
+    "product": "Headphones",
+    "category": "Display Problems",
+    "ticket": "Customer reports that display turns black while audio continues on wireless headphones.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0087",
+    "month": "2025-08",
+    "product": "Camera",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that interface freezes during normal use on mirrorless camera.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0088",
+    "month": "2025-01",
+    "product": "Gaming Device",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that connection drops after waking from standby during online gameplay.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0089",
+    "month": "2025-06",
+    "product": "Smart TV",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that device restarts when switching apps when using HDMI input.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0090",
+    "month": "2025-11",
+    "product": "Headphones",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that network setup fails during first-time configuration when paired with my phone.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0091",
+    "month": "2025-05",
+    "product": "Camera",
+    "category": "Login Problems",
+    "ticket": "Customer reports that cannot sign in to account after password reset when using the camera companion app.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0092",
+    "month": "2025-10",
+    "product": "Gaming Device",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that device is stuck on update screen when opening the game store.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0093",
+    "month": "2025-03",
+    "product": "Smart TV",
+    "category": "Login Problems",
+    "ticket": "Customer reports that two-factor code is not accepted inside the TV streaming app.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0094",
+    "month": "2025-08",
+    "product": "Headphones",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that software patch will not install over Wi-Fi while listening over Bluetooth.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0095",
+    "month": "2025-01",
+    "product": "Camera",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that microphone audio sounds muffled during calls after changing lens settings.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0096",
+    "month": "2025-06",
+    "product": "Gaming Device",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that battery drains quickly after firmware update after controller pairing.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0097",
+    "month": "2025-11",
+    "product": "Smart TV",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that volume is very low even at maximum on Bravia smart TV.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0098",
+    "month": "2025-04",
+    "product": "Headphones",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that charging stops before reaching full capacity on wireless headphones.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0099",
+    "month": "2025-09",
+    "product": "Camera",
+    "category": "Display Problems",
+    "ticket": "Customer reports that HDMI input shows no signal on mirrorless camera.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0100",
+    "month": "2025-03",
+    "product": "Gaming Device",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that menus lag after storage becomes almost full during online gameplay.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0101",
+    "month": "2025-08",
+    "product": "Smart TV",
+    "category": "Display Problems",
+    "ticket": "Customer reports that screen flickers during video playback when using HDMI input.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0102",
+    "month": "2025-01",
+    "product": "Headphones",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that apps take too long to open when paired with my phone.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0103",
+    "month": "2025-06",
+    "product": "Camera",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that device cannot find home network when using the camera companion app.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0104",
+    "month": "2025-11",
+    "product": "Gaming Device",
+    "category": "Login Problems",
+    "ticket": "Customer reports that two-factor code is not accepted when opening the game store.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0105",
+    "month": "2025-04",
+    "product": "Smart TV",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that app cannot connect to the device inside the TV streaming app.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0106",
+    "month": "2025-09",
+    "product": "Headphones",
+    "category": "Login Problems",
+    "ticket": "Customer reports that cannot sign in to account after password reset while listening over Bluetooth.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0107",
+    "month": "2025-02",
+    "product": "Camera",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that latest update caused settings to reset after changing lens settings.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0108",
+    "month": "2025-07",
+    "product": "Gaming Device",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that speaker makes crackling noise after controller pairing.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0109",
+    "month": "2025-01",
+    "product": "Smart TV",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that new firmware version introduced unexpected behavior on Bravia smart TV.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0110",
+    "month": "2025-06",
+    "product": "Headphones",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that left channel is quieter than right channel on wireless headphones.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0111",
+    "month": "2025-11",
+    "product": "Camera",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that device becomes warm and battery life is shorter than expected on mirrorless camera.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0112",
+    "month": "2025-04",
+    "product": "Gaming Device",
+    "category": "Display Problems",
+    "ticket": "Customer reports that screen flickers during video playback during online gameplay.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0113",
+    "month": "2025-09",
+    "product": "Smart TV",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that charging stops before reaching full capacity when using HDMI input.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0114",
+    "month": "2025-02",
+    "product": "Headphones",
+    "category": "Display Problems",
+    "ticket": "Customer reports that dead pixels appeared near the corner when paired with my phone.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0115",
+    "month": "2025-07",
+    "product": "Camera",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that device restarts when switching apps when using the camera companion app.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0116",
+    "month": "2025-12",
+    "product": "Gaming Device",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that network setup fails during first-time configuration when opening the game store.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0117",
+    "month": "2025-05",
+    "product": "Smart TV",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that device feels slow after recent update inside the TV streaming app.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0118",
+    "month": "2025-11",
+    "product": "Headphones",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that Bluetooth pairing fails with phone while listening over Bluetooth.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0119",
+    "month": "2025-04",
+    "product": "Camera",
+    "category": "Login Problems",
+    "ticket": "Customer reports that app says account token expired after changing lens settings.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0120",
+    "month": "2025-09",
+    "product": "Gaming Device",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that software patch will not install over Wi-Fi after controller pairing.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0121",
+    "month": "2025-02",
+    "product": "Smart TV",
+    "category": "Login Problems",
+    "ticket": "Customer reports that subscription account is not recognized on Bravia smart TV.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0122",
+    "month": "2025-07",
+    "product": "Headphones",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that firmware update failed midway and device restarted on wireless headphones.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0123",
+    "month": "2025-12",
+    "product": "Camera",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that volume is very low even at maximum on mirrorless camera.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0124",
+    "month": "2025-05",
+    "product": "Gaming Device",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that charging stops before reaching full capacity during online gameplay.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0125",
+    "month": "2025-10",
+    "product": "Smart TV",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that audio is delayed from video when using HDMI input.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0126",
+    "month": "2025-03",
+    "product": "Headphones",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that power indicator shows low battery after short session when paired with my phone.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0127",
+    "month": "2025-09",
+    "product": "Camera",
+    "category": "Display Problems",
+    "ticket": "Customer reports that screen flickers during video playback when using the camera companion app.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0128",
+    "month": "2025-02",
+    "product": "Gaming Device",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that apps take too long to open when opening the game store.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0129",
+    "month": "2025-07",
+    "product": "Smart TV",
+    "category": "Display Problems",
+    "ticket": "Customer reports that colors look washed out after update inside the TV streaming app.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0130",
+    "month": "2025-12",
+    "product": "Headphones",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that game or media playback stutters while listening over Bluetooth.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0131",
+    "month": "2025-05",
+    "product": "Camera",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that app cannot connect to the device after changing lens settings.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0132",
+    "month": "2025-10",
+    "product": "Gaming Device",
+    "category": "Login Problems",
+    "ticket": "Customer reports that subscription account is not recognized after controller pairing.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0133",
+    "month": "2025-03",
+    "product": "Smart TV",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that Wi-Fi disconnects every few minutes on Bravia smart TV.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0134",
+    "month": "2025-08",
+    "product": "Headphones",
+    "category": "Login Problems",
+    "ticket": "Customer reports that app says account token expired on wireless headphones.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0135",
+    "month": "2025-01",
+    "product": "Camera",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that new firmware version introduced unexpected behavior on mirrorless camera.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0136",
+    "month": "2025-07",
+    "product": "Gaming Device",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that left channel is quieter than right channel during online gameplay.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0137",
+    "month": "2025-12",
+    "product": "Smart TV",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that update completed but device reports old version when using HDMI input.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0138",
+    "month": "2025-05",
+    "product": "Headphones",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that sound cuts out during playback when paired with my phone.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0139",
+    "month": "2025-10",
+    "product": "Camera",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that device loses charge overnight even when idle when using the camera companion app.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0140",
+    "month": "2025-03",
+    "product": "Gaming Device",
+    "category": "Display Problems",
+    "ticket": "Customer reports that colors look washed out after update when opening the game store.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0141",
+    "month": "2025-08",
+    "product": "Smart TV",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that power indicator shows low battery after short session inside the TV streaming app.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0142",
+    "month": "2025-01",
+    "product": "Headphones",
+    "category": "Display Problems",
+    "ticket": "Customer reports that screen brightness changes randomly while listening over Bluetooth.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0143",
+    "month": "2025-06",
+    "product": "Camera",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that device feels slow after recent update after changing lens settings.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0144",
+    "month": "2025-11",
+    "product": "Gaming Device",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that Bluetooth pairing fails with phone after controller pairing.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0145",
+    "month": "2025-05",
+    "product": "Smart TV",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that interface freezes during normal use on Bravia smart TV.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0146",
+    "month": "2025-10",
+    "product": "Headphones",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that connection drops after waking from standby on wireless headphones.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0147",
+    "month": "2025-03",
+    "product": "Camera",
+    "category": "Login Problems",
+    "ticket": "Customer reports that user profile fails to sync across devices on mirrorless camera.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0148",
+    "month": "2025-08",
+    "product": "Gaming Device",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that firmware update failed midway and device restarted during online gameplay.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0149",
+    "month": "2025-01",
+    "product": "Smart TV",
+    "category": "Login Problems",
+    "ticket": "Customer reports that login screen keeps loading without error when using HDMI input.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0150",
+    "month": "2025-06",
+    "product": "Headphones",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that device is stuck on update screen when paired with my phone.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0151",
+    "month": "2025-11",
+    "product": "Camera",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that audio is delayed from video when using the camera companion app.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0152",
+    "month": "2025-04",
+    "product": "Gaming Device",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that power indicator shows low battery after short session when opening the game store.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0153",
+    "month": "2025-09",
+    "product": "Smart TV",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that microphone audio sounds muffled during calls inside the TV streaming app.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0154",
+    "month": "2025-03",
+    "product": "Headphones",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that battery drains quickly after firmware update while listening over Bluetooth.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0155",
+    "month": "2025-08",
+    "product": "Camera",
+    "category": "Display Problems",
+    "ticket": "Customer reports that colors look washed out after update after changing lens settings.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0156",
+    "month": "2025-01",
+    "product": "Gaming Device",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that game or media playback stutters after controller pairing.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0157",
+    "month": "2025-06",
+    "product": "Smart TV",
+    "category": "Display Problems",
+    "ticket": "Customer reports that HDMI input shows no signal on Bravia smart TV.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0158",
+    "month": "2025-11",
+    "product": "Headphones",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that menus lag after storage becomes almost full on wireless headphones.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0159",
+    "month": "2025-04",
+    "product": "Camera",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that Wi-Fi disconnects every few minutes on mirrorless camera.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0160",
+    "month": "2025-09",
+    "product": "Gaming Device",
+    "category": "Login Problems",
+    "ticket": "Customer reports that login screen keeps loading without error during online gameplay.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0161",
+    "month": "2025-02",
+    "product": "Smart TV",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that device cannot find home network when using HDMI input.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0162",
+    "month": "2025-07",
+    "product": "Headphones",
+    "category": "Login Problems",
+    "ticket": "Customer reports that user profile fails to sync across devices when paired with my phone.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0163",
+    "month": "2025-01",
+    "product": "Camera",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that update completed but device reports old version when using the camera companion app.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0164",
+    "month": "2025-06",
+    "product": "Gaming Device",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that sound cuts out during playback when opening the game store.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0165",
+    "month": "2025-11",
+    "product": "Smart TV",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that latest update caused settings to reset inside the TV streaming app.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0166",
+    "month": "2025-04",
+    "product": "Headphones",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that speaker makes crackling noise while listening over Bluetooth.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0167",
+    "month": "2025-09",
+    "product": "Camera",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that battery percentage drops suddenly during use after changing lens settings.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0168",
+    "month": "2025-02",
+    "product": "Gaming Device",
+    "category": "Display Problems",
+    "ticket": "Customer reports that HDMI input shows no signal after controller pairing.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0169",
+    "month": "2025-07",
+    "product": "Smart TV",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that battery drains quickly after firmware update on Bravia smart TV.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0170",
+    "month": "2025-12",
+    "product": "Headphones",
+    "category": "Display Problems",
+    "ticket": "Customer reports that display turns black while audio continues on wireless headphones.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0171",
+    "month": "2025-05",
+    "product": "Camera",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that interface freezes during normal use on mirrorless camera.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0172",
+    "month": "2025-11",
+    "product": "Gaming Device",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that connection drops after waking from standby during online gameplay.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0173",
+    "month": "2025-04",
+    "product": "Smart TV",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that device restarts when switching apps when using HDMI input.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0174",
+    "month": "2025-09",
+    "product": "Headphones",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that network setup fails during first-time configuration when paired with my phone.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0175",
+    "month": "2025-02",
+    "product": "Camera",
+    "category": "Login Problems",
+    "ticket": "Customer reports that cannot sign in to account after password reset when using the camera companion app.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0176",
+    "month": "2025-07",
+    "product": "Gaming Device",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that device is stuck on update screen when opening the game store.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0177",
+    "month": "2025-12",
+    "product": "Smart TV",
+    "category": "Login Problems",
+    "ticket": "Customer reports that two-factor code is not accepted inside the TV streaming app.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0178",
+    "month": "2025-05",
+    "product": "Headphones",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that software patch will not install over Wi-Fi while listening over Bluetooth.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0179",
+    "month": "2025-10",
+    "product": "Camera",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that microphone audio sounds muffled during calls after changing lens settings.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0180",
+    "month": "2025-03",
+    "product": "Gaming Device",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that battery drains quickly after firmware update after controller pairing.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0181",
+    "month": "2025-09",
+    "product": "Smart TV",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that volume is very low even at maximum on Bravia smart TV.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0182",
+    "month": "2025-02",
+    "product": "Headphones",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that charging stops before reaching full capacity on wireless headphones.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0183",
+    "month": "2025-07",
+    "product": "Camera",
+    "category": "Display Problems",
+    "ticket": "Customer reports that HDMI input shows no signal on mirrorless camera.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0184",
+    "month": "2025-12",
+    "product": "Gaming Device",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that menus lag after storage becomes almost full during online gameplay.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0185",
+    "month": "2025-05",
+    "product": "Smart TV",
+    "category": "Display Problems",
+    "ticket": "Customer reports that screen flickers during video playback when using HDMI input.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0186",
+    "month": "2025-10",
+    "product": "Headphones",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that apps take too long to open when paired with my phone.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0187",
+    "month": "2025-03",
+    "product": "Camera",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that device cannot find home network when using the camera companion app.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0188",
+    "month": "2025-08",
+    "product": "Gaming Device",
+    "category": "Login Problems",
+    "ticket": "Customer reports that two-factor code is not accepted when opening the game store.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0189",
+    "month": "2025-01",
+    "product": "Smart TV",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that app cannot connect to the device inside the TV streaming app.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0190",
+    "month": "2025-07",
+    "product": "Headphones",
+    "category": "Login Problems",
+    "ticket": "Customer reports that cannot sign in to account after password reset while listening over Bluetooth.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0191",
+    "month": "2025-12",
+    "product": "Camera",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that latest update caused settings to reset after changing lens settings.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0192",
+    "month": "2025-05",
+    "product": "Gaming Device",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that speaker makes crackling noise after controller pairing.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0193",
+    "month": "2025-10",
+    "product": "Smart TV",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that new firmware version introduced unexpected behavior on Bravia smart TV.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0194",
+    "month": "2025-03",
+    "product": "Headphones",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that left channel is quieter than right channel on wireless headphones.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0195",
+    "month": "2025-08",
+    "product": "Camera",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that device becomes warm and battery life is shorter than expected on mirrorless camera.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0196",
+    "month": "2025-01",
+    "product": "Gaming Device",
+    "category": "Display Problems",
+    "ticket": "Customer reports that screen flickers during video playback during online gameplay.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0197",
+    "month": "2025-06",
+    "product": "Smart TV",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that charging stops before reaching full capacity when using HDMI input.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0198",
+    "month": "2025-11",
+    "product": "Headphones",
+    "category": "Display Problems",
+    "ticket": "Customer reports that dead pixels appeared near the corner when paired with my phone.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0199",
+    "month": "2025-05",
+    "product": "Camera",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that device restarts when switching apps when using the camera companion app.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0200",
+    "month": "2025-10",
+    "product": "Gaming Device",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that network setup fails during first-time configuration when opening the game store.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0201",
+    "month": "2025-03",
+    "product": "Smart TV",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that device feels slow after recent update inside the TV streaming app.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0202",
+    "month": "2025-08",
+    "product": "Headphones",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that Bluetooth pairing fails with phone while listening over Bluetooth.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0203",
+    "month": "2025-01",
+    "product": "Camera",
+    "category": "Login Problems",
+    "ticket": "Customer reports that app says account token expired after changing lens settings.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0204",
+    "month": "2025-06",
+    "product": "Gaming Device",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that software patch will not install over Wi-Fi after controller pairing.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0205",
+    "month": "2025-11",
+    "product": "Smart TV",
+    "category": "Login Problems",
+    "ticket": "Customer reports that subscription account is not recognized on Bravia smart TV.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0206",
+    "month": "2025-04",
+    "product": "Headphones",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that firmware update failed midway and device restarted on wireless headphones.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0207",
+    "month": "2025-09",
+    "product": "Camera",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that volume is very low even at maximum on mirrorless camera.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0208",
+    "month": "2025-03",
+    "product": "Gaming Device",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that charging stops before reaching full capacity during online gameplay.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0209",
+    "month": "2025-08",
+    "product": "Smart TV",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that audio is delayed from video when using HDMI input.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0210",
+    "month": "2025-01",
+    "product": "Headphones",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that power indicator shows low battery after short session when paired with my phone.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0211",
+    "month": "2025-06",
+    "product": "Camera",
+    "category": "Display Problems",
+    "ticket": "Customer reports that screen flickers during video playback when using the camera companion app.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0212",
+    "month": "2025-11",
+    "product": "Gaming Device",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that apps take too long to open when opening the game store.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0213",
+    "month": "2025-04",
+    "product": "Smart TV",
+    "category": "Display Problems",
+    "ticket": "Customer reports that colors look washed out after update inside the TV streaming app.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  },
+  {
+    "id": "TKT-0214",
+    "month": "2025-09",
+    "product": "Headphones",
+    "category": "Performance Problems",
+    "ticket": "Customer reports that game or media playback stutters while listening over Bluetooth.",
+    "root_cause": "Background processing, storage pressure, or recent software changes are reducing performance.",
+    "resolution": "Restart the device, remove unused apps or files, install updates, and reset settings if the issue continues."
+  },
+  {
+    "id": "TKT-0215",
+    "month": "2025-02",
+    "product": "Camera",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that app cannot connect to the device after changing lens settings.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0216",
+    "month": "2025-07",
+    "product": "Gaming Device",
+    "category": "Login Problems",
+    "ticket": "Customer reports that subscription account is not recognized after controller pairing.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0217",
+    "month": "2025-01",
+    "product": "Smart TV",
+    "category": "Connectivity Issues",
+    "ticket": "Customer reports that Wi-Fi disconnects every few minutes on Bravia smart TV.",
+    "root_cause": "Wireless pairing, router compatibility, or network state is interrupting connectivity.",
+    "resolution": "Forget and reconnect the network, restart both devices, update firmware, and test with another network or source device."
+  },
+  {
+    "id": "TKT-0218",
+    "month": "2025-06",
+    "product": "Headphones",
+    "category": "Login Problems",
+    "ticket": "Customer reports that app says account token expired on wireless headphones.",
+    "root_cause": "Authentication token, account sync, or service validation issue is blocking login.",
+    "resolution": "Reset the password, clear app cache, verify account status, check service availability, and retry login."
+  },
+  {
+    "id": "TKT-0219",
+    "month": "2025-11",
+    "product": "Camera",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that new firmware version introduced unexpected behavior on mirrorless camera.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0220",
+    "month": "2025-04",
+    "product": "Gaming Device",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that left channel is quieter than right channel during online gameplay.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0221",
+    "month": "2025-09",
+    "product": "Smart TV",
+    "category": "Firmware Issues",
+    "ticket": "Customer reports that update completed but device reports old version when using HDMI input.",
+    "root_cause": "Firmware installation or compatibility issue is preventing normal device operation.",
+    "resolution": "Confirm the firmware version, retry on a stable network, keep the device powered, and perform a settings reset if needed."
+  },
+  {
+    "id": "TKT-0222",
+    "month": "2025-02",
+    "product": "Headphones",
+    "category": "Audio Problems",
+    "ticket": "Customer reports that sound cuts out during playback when paired with my phone.",
+    "root_cause": "Audio routing, codec negotiation, or speaker calibration is causing degraded sound.",
+    "resolution": "Reconnect the device, reset audio settings, test another source, and install the latest firmware."
+  },
+  {
+    "id": "TKT-0223",
+    "month": "2025-07",
+    "product": "Camera",
+    "category": "Battery Issues",
+    "ticket": "Customer reports that device loses charge overnight even when idle when using the camera companion app.",
+    "root_cause": "Power-management behavior or battery calibration is causing abnormal battery drain.",
+    "resolution": "Restart the device, check battery usage, install the latest firmware, and recalibrate the battery if supported."
+  },
+  {
+    "id": "TKT-0224",
+    "month": "2025-12",
+    "product": "Gaming Device",
+    "category": "Display Problems",
+    "ticket": "Customer reports that colors look washed out after update when opening the game store.",
+    "root_cause": "Display settings, panel behavior, or input handshake is causing visual instability.",
+    "resolution": "Restart the device, test another cable or input, reset picture settings, and check for firmware updates."
+  }
+]
